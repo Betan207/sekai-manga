@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio - SekaiManga</title>
+    <!-- Hoja de estilos principal -->
+<link rel="stylesheet" href="css/styles.css">
+<!-- ==================== METADATOS SEO ==================== -->
+<meta name="description" content="Directorio completo de mangas y manhwas en SekaiManga. Busca por género, título o puntuación. Más de 17 títulos disponibles.">
+<meta name="keywords" content="directorio manga, catálogo manhwa, géneros manga, lista manga online, ranking manga">
+<meta name="author" content="SekaiManga">
+<meta name="robots" content="index, follow">
+<meta name="language" content="Spanish">
+<meta property="og:title" content="Directorio - SekaiManga">
+<meta property="og:description" content="Explora nuestro catálogo completo de mangas y manhwas organizados por género y puntuación.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sekaimanga.com/directorio.html">
+<meta property="og:image" content="img/sl.jpg">
+
+<!-- ==================== SCHEMA.ORG (SEMÀNTICA ESTRUCTURADA) ==================== -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Directorio de Manga y Manhwa - SekaiManga",
+    "url": "https://www.sekaimanga.com/directorio.html",
+    "description": "Catálogo completo de mangas y manhwas disponibles en SekaiManga.",
+    "inLanguage": "es",
+    "hasPart": [
+        {
+            "@type": "Book",
+            "name": "One Piece",
+            "author": "Eiichiro Oda",
+            "genre": "Aventura, Comedia",
+            "inLanguage": "es"
+        },
+        {
+            "@type": "Book",
+            "name": "Solo Leveling",
+            "author": "Chugong",
+            "genre": "Acción, Fantasía",
+            "inLanguage": "es"
+        },
+        {
+            "@type": "Book",
+            "name": "Jujutsu Kaisen",
+            "author": "Gege Akutami",
+            "genre": "Sobrenatural, Shonen",
+            "inLanguage": "es"
+        }
+    ]
+}
+</script>
+</head>
+<body>
+
+    <!-- ==================== CABECERA Y NAVEGACIÓN ==================== -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo"><span>Sekai</span>Manga</a>
+            <div class="header-tools">
+                <!-- Buscador rápido en la cabecera -->
+                <div class="search-mini">
+                    <input type="text" placeholder="Buscar manga...">
+                    <button aria-label="Buscar">🔍</button>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="directorio.html" class="active">Directorio</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="login.html" class="btn btn-sm btn-login">Login</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+    <main class="container">
+        <h2 class="section-title">Directorio Completo</h2>
+
+        <!-- Barra de búsqueda para filtrar por nombre o género -->
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar por nombre o género..." class="form-control">
+        </div>
+
+        <!-- ==================== RANKING DE MANGAS ==================== -->
+<section style="margin: 40px 0;">
+    <h2 class="section-title">Ranking de los Más Leídos</h2>
+
+    <table class="ranking-table">
+        <!-- Fila de cabecera: colspan une las 4 columnas en un título -->
+        <thead>
+            <tr>
+                <th colspan="4">🏆 Top Mangas y Manhwas de la Semana</th>
+            </tr>
+            <tr>
+                <th>#</th>
+                <th>Título</th>
+                <th>Género</th>
+                <th>Puntuación</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <!-- rowspan agrupa "Manga" abarcando las primeras 3 filas -->
+            <tr>
+                <td rowspan="3" class="category-cell">Manga</td>
+                <td>1. One Piece</td>
+                <td>Aventura / Comedia</td>
+                <td>⭐ 5.0</td>
+            </tr>
+            <tr>
+                <td>2. Jujutsu Kaisen</td>
+                <td>Sobrenatural / Shonen</td>
+                <td>⭐ 4.9</td>
+            </tr>
+            <tr>
+                <td>3. Chainsaw Man</td>
+                <td>Acción / Sobrenatural</td>
+                <td>⭐ 4.7</td>
+            </tr>
+
+            <!-- rowspan agrupa "Manhwa" abarcando las siguientes 3 filas -->
+            <tr>
+                <td rowspan="3" class="category-cell">Manhwa</td>
+                <td>1. Solo Leveling</td>
+                <td>Acción / Fantasía</td>
+                <td>⭐ 4.9</td>
+            </tr>
+            <tr>
+                <td>2. Tower of God</td>
+                <td>Acción / Fantasía</td>
+                <td>⭐ 4.8</td>
+            </tr>
+            <tr>
+                <td>3. God of Highschool</td>
+                <td>Acción / Comedia</td>
+                <td>⭐ 4.6</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- ==================== GÉNEROS Y SUB-GÉNEROS ==================== -->
+<section style="margin: 40px 0;">
+    <h2 class="section-title">Explorar por Géneros</h2>
+
+    <ul class="genre-list">
+        <li>Acción
+            <ul>
+                <li>Artes marciales</li>
+                <li>Batallas épicas</li>
+                <li>Supervivencia</li>
+            </ul>
+        </li>
+        <li>Fantasía
+            <ul>
+                <li>Isekai (otro mundo)</li>
+                <li>Magia y hechicería</li>
+                <li>Dungeons y RPG</li>
+            </ul>
+        </li>
+        <li>Shonen
+            <ul>
+                <li>Deportes</li>
+                <li>Amistad y superación</li>
+                <li>Torneos</li>
+            </ul>
+        </li>
+        <li>Seinen
+            <ul>
+                <li>Thriller psicológico</li>
+                <li>Drama adulto</li>
+                <li>Histórico</li>
+            </ul>
+        </li>
+        <li>Sobrenatural
+            <ul>
+                <li>Demonios y espíritus</li>
+                <li>Poderes ocultos</li>
+                <li>Terror</li>
+            </ul>
+        </li>
+    </ul>
+</section>
+
+<!-- ==================== ENLACES EXTERNOS ==================== -->
+<section style="margin: 40px 0;">
+    <h2 class="section-title">Recursos y Webs Recomendadas</h2>
+    <p style="color: var(--text-muted); margin-bottom: 20px;">
+        ¿Quieres saber más sobre el mundo del manga y el manhwa? 
+        Te dejamos algunos recursos de confianza:
+    </p>
+
+    <div class="external-links">
+        <a href="https://mangaplus.shueisha.co.jp" target="_blank" rel="noopener noreferrer" class="external-card">
+            <span class="ext-icon">📖</span>
+            <div>
+                <strong>Manga Plus</strong>
+                <p>Plataforma oficial de Shueisha para leer manga en español de forma legal y gratuita.</p>
+            </div>
+        </a>
+        <a href="https://myanimelist.net" target="_blank" rel="noopener noreferrer" class="external-card">
+            <span class="ext-icon">📊</span>
+            <div>
+                <strong>MyAnimeList</strong>
+                <p>La base de datos más grande de anime y manga del mundo. Rankings, reseñas y comunidad.</p>
+            </div>
+        </a>
+        <a href="https://www.webtoons.com/es" target="_blank" rel="noopener noreferrer" class="external-card">
+            <span class="ext-icon">🌐</span>
+            <div>
+                <strong>Webtoons</strong>
+                <p>Portal oficial de manhwas coreanos. Hogar de títulos como Tower of God y Solo Leveling.</p>
+            </div>
+        </a>
+        <a href="https://anilist.co" target="_blank" rel="noopener noreferrer" class="external-card">
+            <span class="ext-icon">⭐</span>
+            <div>
+                <strong>AniList</strong>
+                <p>Descubre, organiza y puntúa tus mangas y animes favoritos con una comunidad activa.</p>
+            </div>
+        </a>
+    </div>
+</section>
+
+        <!-- Cuadrícula de tarjetas: todos los mangas y manhwas disponibles -->
+        <div class="grid">
+            <article class="card">
+                <img src="img/ghs1.jpg" alt="God of Highschool - Portada">
+                <div class="card-content">
+                    <h3>God of Highschool</h3>
+                    <p>Acción / Comedia</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/bs.jpg" alt="Berserk - Portada">
+                <div class="card-content">
+                    <h3>Berserk</h3>
+                    <p>Acción / Fantasía</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/vag.jpg" alt="Vagabond - Portada">
+                <div class="card-content">
+                    <h3>Vagabond</h3>
+                    <p>Histórico / Seinen</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/mons.jpg" alt="Monster - Portada">
+                <div class="card-content">
+                    <h3>Monster</h3>
+                    <p>Misterio / Drama</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/naruto.jpg" alt="Naruto - Portada">
+                <div class="card-content">
+                    <h3>Naruto</h3>
+                    <p>Shonen / Acción</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/bleach.jpg" alt="Bleach - Portada">
+                <div class="card-content">
+                    <h3>Bleach</h3>
+                    <p>Sobrenatural</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/twg1.jpg" alt="Tower of God - Portada">
+                <div class="card-content">
+                    <h3>Tower of God</h3>
+                    <p>Acción / Fantasía</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/deathnote.jpg" alt="Death Note - Portada">
+                <div class="card-content">
+                    <h3>Death Note</h3>
+                    <p>Thriller</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/op.jpg" alt="One Piece - Portada">
+                <div class="card-content">
+                    <h3>One Piece</h3>
+                    <p>Aventura / Comedia</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/jjk1.jpg" alt="Jujutsu Kaisen - Portada">
+                <div class="card-content">
+                    <h3>Jujutsu Kaisen</h3>
+                    <p>Sobrenatural / Shonen</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/sl.jpg" alt="Solo Leveling - Portada">
+                <div class="card-content">
+                    <h3>Solo Leveling</h3>
+                    <p>Acción / Fantasía</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/k8.jpg" alt="Kaiju No.8 - Portada">
+                <div class="card-content">
+                    <h3>Kaiju No.8</h3>
+                    <p>Acción / Sobrenatural</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/bl.jpg" alt="Blue Lock - Portada">
+                <div class="card-content">
+                    <h3>Blue Lock</h3>
+                    <p>Deportes</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/ddd.jpg" alt="Dandadan - Portada">
+                <div class="card-content">
+                    <h3>Dandadan</h3>
+                    <p>Sobrenatural / Romance</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/mha.jpg" alt="My Hero Academia - Portada">
+                <div class="card-content">
+                    <h3>My Hero Academia</h3>
+                    <p>Acción / Shonen</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/cm.jpg" alt="Chainsaw Man - Portada">
+                <div class="card-content">
+                    <h3>Chainsaw Man</h3>
+                    <p>Acción / Sobrenatural</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="img/bc.jpg" alt="Black Clover - Portada">
+                <div class="card-content">
+                    <h3>Black Clover</h3>
+                    <p>Acción / Fantasía</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo"><span>Sekai</span>Manga</div>
+            <p>&copy; 2025 SekaiManga. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="politicas.html">Sobre Nosotros</a>
+                <a href="politicas.html">Política de Privacidad</a>
+                <a href="politicas.html">Términos</a>
+                <a href="politicas.html">DMCA</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== AVISO DE COOKIES (RGPD) ==================== -->
+<div class="cookie-banner" id="cookie-banner">
+    <div class="cookie-content">
+        <span>🍪</span>
+        <p>
+            Utilizamos cookies propias y de terceros para mejorar tu experiencia de navegación. 
+            Al continuar navegando, aceptas nuestra 
+            <a href="politicas.html">Política de Privacidad</a>.
+        </p>
+    </div>
+    <!-- Enlace que actúa como botón de aceptar usando el truco CSS :target -->
+    <a href="#cookie-accepted" class="btn btn-sm cookie-btn">Aceptar</a>
+</div>
+
+</body>
+</html>

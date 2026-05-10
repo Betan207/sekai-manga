@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SekaiManga - Tu Portal de Manga & Manhwa</title>
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- ==================== METADATOS SEO ==================== -->
+<!-- Descripción de la página para motores de búsqueda -->
+<meta name="description" content="SekaiManga es la comunidad más grande de habla hispana para leer manga, manhwa y manhua. Encuentra los últimos capítulos de One Piece, Solo Leveling, Jujutsu Kaisen y más.">
+<!-- Palabras clave relacionadas con el contenido -->
+<meta name="keywords" content="manga, manhwa, manhua, leer manga online, One Piece, Solo Leveling, Jujutsu Kaisen, SekaiManga, anime, cómic japonés">
+<!-- Autor del sitio web -->
+<meta name="author" content="SekaiManga">
+<!-- Indica a los buscadores que indexen la página y sigan sus enlaces -->
+<meta name="robots" content="index, follow">
+<!-- Idioma del contenido -->
+<meta name="language" content="Spanish">
+<!-- Metadatos Open Graph: cómo se ve al compartir en redes sociales -->
+<meta property="og:title" content="SekaiManga - Tu Portal de Manga & Manhwa">
+<meta property="og:description" content="Lee manga y manhwa online en español. Los mejores títulos actualizados cada día.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sekaimanga.com">
+<meta property="og:image" content="img/ghs.jpg">
+
+<!-- ==================== SCHEMA.ORG (SEMÀNTICA ESTRUCTURADA) ==================== -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "SekaiManga",
+    "url": "https://www.sekaimanga.com",
+    "description": "La comunidad más grande de habla hispana para leer manga, manhwa y manhua online.",
+    "inLanguage": "es",
+    "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.sekaimanga.com/directorio.html?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+    }
+}
+</script>
+</head>
+
+<body>
+    <!-- ==================== CABECERA Y NAVEGACIÓN ==================== -->
+    <header>
+        <div class="nav-container">
+            <!-- Logotipo con enlace a inicio -->
+            <a href="index.html" class="logo"><span>Sekai</span>Manga</a>
+
+            <div class="header-tools">
+                <!-- Barra de búsqueda rápida -->
+                <div class="search-mini">
+                    <input type="text" placeholder="Buscar manga..." />
+                    <button aria-label="Buscar">🔍</button>
+                </div>
+
+                <!-- Menú de navegación principal -->
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Inicio</a></li>
+                        <li><a href="directorio.html">Directorio</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li>
+                            <a href="login.html" class="btn btn-sm btn-login">Login</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+<!-- ==================== VÍDEO PROMOCIONAL ==================== -->
+<section class="video-section">
+    <h2 class="section-title">Últimos Estrenos en Anime</h2>
+    <div class="video-wrapper">
+        <video
+            controls
+            width="100%"
+            poster="img/ghs.jpg"
+            title="Vídeo promocional - SekaiManga">
+            <source src="video/videogoh.mp4" type="video/mp4">
+            <!-- Mensaje para navegadores que no soporten video HTML5 -->
+            Tu navegador no soporta la reproducción de vídeo HTML5.
+        </video>
+    </div>
+</section>
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+    <main class="container">
+        <!-- SECCIÓN HERO: imagen destacada con título y botón de acción -->
+        <section class="hero">
+            <img src="img/ghs.jpg" alt="God of Highschool - Manga Destacado" />
+            <div class="hero-content">
+                <span class="badge">DESTACADO</span>
+                <h1>God of Highschool</h1>
+                <p>
+                    Una historia que ya ha enganchado a más de 5 millones de personas.
+                    ¡Únete!
+                </p>
+                <a href="directorio.html" class="btn">Empezar a leer</a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SOBRE NOSOTROS: descripción breve de la plataforma -->
+        <section class="about-section">
+            <h2 class="section-title">¿Qué es SekaiManga?</h2>
+            <p>
+                Somos la comunidad más grande de habla hispana dedicada a la difusión
+                de <strong>Mangas, Manhwas y Manhuas</strong>. Aquí encontrarás
+                traducciones de alta calidad, estrenos simultáneos y un espacio para
+                compartir tu pasión por el arte asiático.
+            </p>
+        </section>
+
+        <!-- LAYOUT DE DOS COLUMNAS: contenido principal + barra lateral -->
+        <div class="main-layout">
+            <!-- ===== COLUMNA PRINCIPAL ===== -->
+            <div class="content-side">
+                <!-- MANGAS DESTACADOS: dos tarjetas grandes de presentación -->
+                <section>
+                    <h2 class="section-title">Mangas Destacados</h2>
+                    <div class="featured-grid">
+                        <article class="featured-card">
+                            <img src="img/twg.jpg" alt="Tower of God - Portada" />
+                            <div class="featured-info">
+                                <h3>Tower of God</h3>
+                                <span>Acción • Fantasía</span>
+                            </div>
+                        </article>
+                        <article class="featured-card">
+                            <img src="img/jjk.jpg" alt="Jujutsu Kaisen - Portada" />
+                            <div class="featured-info">
+                                <h3>Jujutsu Kaisen</h3>
+                                <span>Sobrenatural • Shonen</span>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- NOVEDADES RECIENTES: cuadrícula de tarjetas con capítulos nuevos -->
+                <section style="margin-top: 40px">
+                    <div class="section-header">
+                        <h2 class="section-title">Novedades Recientes</h2>
+                    </div>
+                    <div class="grid">
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/sl.jpg" alt="Solo Leveling - Portada" />
+                                <span class="card-badge">Cap. 189</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Solo Leveling</h3>
+                                <p>Hace 2 horas • ⭐ 4.9</p>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/op.jpg" alt="One Piece - Portada" />
+                                <span class="card-badge">Cap. 1156</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>One Piece</h3>
+                                <p>Hace 5 horas • ⭐ 5.0</p>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/k8.jpg" alt="Kaiju No. 8 - Portada" />
+                                <span class="card-badge">Cap. 117</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Kaiju No. 8</h3>
+                                <p>Hace 12 horas • ⭐ 4.7</p>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/bl.jpg" alt="Blue Lock - Portada" />
+                                <span class="card-badge">Cap. 315</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Blue Lock</h3>
+                                <p>Ayer • ⭐ 4.8</p>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/ddd.jpg" alt="Dandadan - Portada" />
+                                <span class="card-badge">Cap. 147</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Dandadan</h3>
+                                <p>Hace 1 hora • ⭐ 4.9</p>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/mha.jpg" alt="My Hero Academia - Portada" />
+                                <span class="card-badge">Cap. 400</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>My Hero Academia</h3>
+                                <p>Hace 1 semana • ⭐ 4.3</p>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/cm.jpg" alt="Chainsaw Man - Portada" />
+                                <span class="card-badge">Cap. 144</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Chainsaw Man</h3>
+                                <p>Hace 1 semana • ⭐ 4.7</p>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="img-container">
+                                <img src="img/bc.jpg" alt="Black Clover - Portada" />
+                                <span class="card-badge">Cap. 372</span>
+                            </div>
+                            <div class="card-content">
+                                <h3>Black Clover</h3>
+                                <p>Hace 1 semana • ⭐ 4.6</p>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Botón para ir al directorio completo -->
+                    <div style="text-align: center; margin-top: 30px">
+                        <a href="directorio.html" class="btn btn-outline">Ver más contenido</a>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ===== BARRA LATERAL ===== -->
+            <aside class="sidebar">
+                <!-- Caja de estrenos del día -->
+                <section class="sidebar-box">
+                    <h3 class="sidebar-title">Estrenos de Hoy</h3>
+                    <ul class="release-list">
+                        <li>
+                            <span class="time">14:00</span>
+                            <span class="title">Black Clover</span>
+                            <span class="chapter">373</span>
+                        </li>
+                        <li>
+                            <span class="time">12:30</span>
+                            <span class="title">My Hero Academia</span>
+                            <span class="chapter">401</span>
+                        </li>
+                        <li>
+                            <span class="time">10:00</span>
+                            <span class="title">Chainsaw Man</span>
+                            <span class="chapter">145</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Chat comunitario visual (simulado, sin lógica real) -->
+                <section class="sidebar-box community-box">
+                    <h3 class="sidebar-title">Comunidad Live</h3>
+                    <div class="comment">
+                        <div class="user-meta">
+                            <img src="https://i.pravatar.cc/30?u=1" alt="Avatar usuario MangaLover99" />
+                            <strong>MangaLover99</strong>
+                        </div>
+                        <p>¿Alguien sabe cuándo sale el siguiente de Solo Leveling?</p>
+                    </div>
+                    <div class="comment">
+                        <div class="user-meta">
+                            <img src="https://i.pravatar.cc/30?u=2" alt="Avatar usuario OtakuKing" />
+                            <strong>OtakuKing</strong>
+                        </div>
+                        <p>One Piece está en su mejor momento.</p>
+                    </div>
+                    <button class="btn btn-sm" style="width: 100%; margin-top: 10px; font-size: 0.8rem">
+                        Unirse al Discord
+                    </button>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo"><span>Sekai</span>Manga</div>
+            <p>&copy; 2025 SekaiManga. Hecho por y para fans del manga.</p>
+            <!-- Navegación secundaria con páginas legales y soporte -->
+            <div class="footer-links">
+                <a href="politicas.html">Sobre Nosotros</a>
+                <a href="politicas.html">Política de Privacidad</a>
+                <a href="politicas.html">Términos</a>
+                <a href="politicas.html">DMCA</a>
+                <a href="contacto.html">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== AVISO DE COOKIES (RGPD) ==================== -->
+<div class="cookie-banner" id="cookie-banner">
+    <div class="cookie-content">
+        <span>🍪</span>
+        <p>
+            Utilizamos cookies propias y de terceros para mejorar tu experiencia de navegación. 
+            Al continuar navegando, aceptas nuestra 
+            <a href="politicas.html">Política de Privacidad</a>.
+        </p>
+    </div>
+    <!-- Enlace que actúa como botón de aceptar usando el truco CSS :target -->
+    <a href="#cookie-accepted" class="btn btn-sm cookie-btn">Aceptar</a>
+</div>
+
+</body>
+
+</html>

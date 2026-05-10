@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - SekaiManga</title>
+    <!-- Hoja de estilos principal -->
+<link rel="stylesheet" href="css/styles.css">
+<!-- ==================== METADATOS SEO ==================== -->
+<meta name="description" content="Contacta con el equipo de SekaiManga. Reporta errores, solicita nuevos títulos o envíanos tus sugerencias a través de nuestro formulario.">
+<meta name="keywords" content="contacto SekaiManga, soporte manga, reportar error, sugerencias manga">
+<meta name="author" content="SekaiManga">
+<meta name="robots" content="index, follow">
+<meta name="language" content="Spanish">
+<meta property="og:title" content="Contacto - SekaiManga">
+<meta property="og:description" content="¿Tienes alguna duda o sugerencia? Escríbenos y te responderemos lo antes posible.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sekaimanga.com/contacto.html">
+<meta property="og:image" content="img/ghs.jpg">
+
+<!-- ==================== SCHEMA.ORG (SEMÀNTICA ESTRUCTURADA) ==================== -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contacto - SekaiManga",
+    "url": "https://www.sekaimanga.com/contacto.html",
+    "description": "Formulario de contacto de SekaiManga para reportar errores y enviar sugerencias.",
+    "inLanguage": "es"
+}
+</script>
+</head>
+<body>
+
+    <!-- ==================== CABECERA Y NAVEGACIÓN ==================== -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo"><span>Sekai</span>Manga</a>
+            <div class="header-tools">
+                <div class="search-mini">
+                    <input type="text" placeholder="Buscar manga...">
+                    <button aria-label="Buscar">🔍</button>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="directorio.html">Directorio</a></li>
+                        <li><a href="contacto.html" class="active">Contacto</a></li>
+                        <li><a href="login.html" class="btn btn-sm btn-login">Login</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+    <main class="container">
+        <section class="contact-section">
+            <h2 class="section-title">Formulario de Contacto</h2>
+            <p style="margin-bottom: 20px; color: #9ca3af;">
+                ¿Quieres pedir un manga o reportar un error? Escríbenos.
+            </p>
+
+            <!-- Formulario de contacto: acción vacía, simulación con alert -->
+            <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Mensaje enviado con éxito');">
+
+                <!-- Campo: nombre completo -->
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" class="form-control" required placeholder="Tu nombre">
+                </div>
+
+                <!-- Campo: correo electrónico -->
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" class="form-control" required placeholder="tu@email.com">
+                </div>
+
+                <!-- Campo: mensaje o sugerencia -->
+                <div class="form-group">
+                    <label for="mensaje">Mensaje o Sugerencia</label>
+                    <textarea id="mensaje" class="form-control" rows="5" required placeholder="¿En qué podemos ayudarte?"></textarea>
+                </div>
+
+                <!-- Consentimiento explícito RGPD obligatorio para enviar el formulario -->
+<div class="form-group">
+    <label class="checkbox-label">
+        <input type="checkbox" required>
+        He leído y acepto la 
+        <a href="politicas.html" style="color: var(--primary-light);">Política de Privacidad</a> 
+        y el tratamiento de mis datos según el RGPD.
+    </label>
+</div>
+
+                <button type="submit" class="btn" style="width: 100%;">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo"><span>Sekai</span>Manga</div>
+            <p>&copy; 2025 SekaiManga. Estamos para ayudarte.</p>
+            <div class="footer-links">
+                <a href="politicas.html">Sobre Nosotros</a>
+                <a href="politicas.html">Política de Privacidad</a>
+                <a href="politicas.html">Términos</a>
+                <a href="politicas.html">DMCA</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== AVISO DE COOKIES (RGPD) ==================== -->
+<div class="cookie-banner" id="cookie-banner">
+    <div class="cookie-content">
+        <span>🍪</span>
+        <p>
+            Utilizamos cookies propias y de terceros para mejorar tu experiencia de navegación. 
+            Al continuar navegando, aceptas nuestra 
+            <a href="politicas.html">Política de Privacidad</a>.
+        </p>
+    </div>
+    <!-- Enlace que actúa como botón de aceptar usando el truco CSS :target -->
+    <a href="#cookie-accepted" class="btn btn-sm cookie-btn">Aceptar</a>
+</div>
+
+</body>
+</html>
